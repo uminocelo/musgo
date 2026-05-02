@@ -77,31 +77,40 @@
   padding-right: calc(var(--grid-gutter-width) / 2);
   padding-left: calc(var(--grid-gutter-width) / 2);
   box-sizing: border-box;
-  flex-basis: 100%;
 }
 
 [data-musgo-block="1"] {
-  flex: 0 0 calc(1 / var(--grid-total-columns) * 100%);
+  flex-basis: calc(1 / var(--grid-total-columns) * 100%);
+  flex-grow: 0;
+  flex-shrink: 0;
   max-width: calc(1 / var(--grid-total-columns) * 100%);
 }
 
 [data-musgo-block="2"] {
-  flex: 0 0 calc(3 / var(--grid-total-columns) * 100%);
+  flex-basis: calc(3 / var(--grid-total-columns) * 100%);
+  flex-grow: 0;
+  flex-shrink: 0;
   max-width: calc(3 / var(--grid-total-columns) * 100%);
 }
 
 [data-musgo-block="3"] {
-  flex: 0 0 calc(6 / var(--grid-total-columns) * 100%);
+  flex-basis: calc(6 / var(--grid-total-columns) * 100%);
+  flex-grow: 0;
+  flex-shrink: 0;
   max-width: calc(6 / var(--grid-total-columns) * 100%);
 }
 
 [data-musgo-block="4"] {
-  flex: 0 0 calc(9 / var(--grid-total-columns) * 100%);
+  flex-basis: calc(9 / var(--grid-total-columns) * 100%);
+  flex-grow: 0;
+  flex-shrink: 0;
   max-width: calc(9 / var(--grid-total-columns) * 100%);
 }
 
 [data-musgo-block="5"] {
-  flex: 0 0 calc(12 / var(--grid-total-columns) * 100%);
+  flex-basis: calc(12 / var(--grid-total-columns) * 100%);
+  flex-grow: 0;
+  flex-shrink: 0;
   max-width: calc(12 / var(--grid-total-columns) * 100%);
 }
 
@@ -113,23 +122,33 @@
 
 @media (min-width: var(--breakpoint-sm)) {
   [data-musgo-block-sm="1"] {
-    flex: 0 0 calc(1 / var(--grid-total-columns) * 100%);
+    flex-basis: calc(1 / var(--grid-total-columns) * 100%);
+    flex-grow: 0;
+    flex-shrink: 0;
     max-width: calc(1 / var(--grid-total-columns) * 100%);
   }
   [data-musgo-block-sm="2"] {
-    flex: 0 0 calc(3 / var(--grid-total-columns) * 100%);
+    flex-basis: calc(3 / var(--grid-total-columns) * 100%);
+    flex-grow: 0;
+    flex-shrink: 0;
     max-width: calc(3 / var(--grid-total-columns) * 100%);
   }
   [data-musgo-block-sm="3"] {
-    flex: 0 0 calc(6 / var(--grid-total-columns) * 100%);
+    flex-basis: calc(6 / var(--grid-total-columns) * 100%);
+    flex-grow: 0;
+    flex-shrink: 0;
     max-width: calc(6 / var(--grid-total-columns) * 100%);
   }
   [data-musgo-block-sm="4"] {
-    flex: 0 0 calc(9 / var(--grid-total-columns) * 100%);
+    flex-basis: calc(9 / var(--grid-total-columns) * 100%);
+    flex-grow: 0;
+    flex-shrink: 0;
     max-width: calc(9 / var(--grid-total-columns) * 100%);
   }
   [data-musgo-block-sm="5"] {
-    flex: 0 0 calc(12 / var(--grid-total-columns) * 100%);
+    flex-basis: calc(12 / var(--grid-total-columns) * 100%);
+    flex-grow: 0;
+    flex-shrink: 0;
     max-width: calc(12 / var(--grid-total-columns) * 100%);
   }
   [data-musgo-block-sm=""] {
@@ -140,23 +159,33 @@
 }
 @media (min-width: var(--breakpoint-md)) {
   [data-musgo-block-md="1"] {
-    flex: 0 0 calc(1 / var(--grid-total-columns) * 100%);
+    flex-basis: calc(1 / var(--grid-total-columns) * 100%);
+    flex-grow: 0;
+    flex-shrink: 0;
     max-width: calc(1 / var(--grid-total-columns) * 100%);
   }
   [data-musgo-block-md="2"] {
-    flex: 0 0 calc(3 / var(--grid-total-columns) * 100%);
+    flex-basis: calc(3 / var(--grid-total-columns) * 100%);
+    flex-grow: 0;
+    flex-shrink: 0;
     max-width: calc(3 / var(--grid-total-columns) * 100%);
   }
   [data-musgo-block-md="3"] {
-    flex: 0 0 calc(6 / var(--grid-total-columns) * 100%);
+    flex-basis: calc(6 / var(--grid-total-columns) * 100%);
+    flex-grow: 0;
+    flex-shrink: 0;
     max-width: calc(6 / var(--grid-total-columns) * 100%);
   }
   [data-musgo-block-md="4"] {
-    flex: 0 0 calc(9 / var(--grid-total-columns) * 100%);
+    flex-basis: calc(9 / var(--grid-total-columns) * 100%);
+    flex-grow: 0;
+    flex-shrink: 0;
     max-width: calc(9 / var(--grid-total-columns) * 100%);
   }
   [data-musgo-block-md="5"] {
-    flex: 0 0 calc(12 / var(--grid-total-columns) * 100%);
+    flex-basis: calc(12 / var(--grid-total-columns) * 100%);
+    flex-grow: 0;
+    flex-shrink: 0;
     max-width: calc(12 / var(--grid-total-columns) * 100%);
   }
   [data-musgo-block-md=""] {
@@ -167,23 +196,33 @@
 }
 @media (min-width: var(--breakpoint-lg)) {
   [data-musgo-block-lg="1"] {
-    flex: 0 0 calc(1 / var(--grid-total-columns) * 100%);
+    flex-basis: calc(1 / var(--grid-total-columns) * 100%);
+    flex-grow: 0;
+    flex-shrink: 0;
     max-width: calc(1 / var(--grid-total-columns) * 100%);
   }
   [data-musgo-block-lg="2"] {
-    flex: 0 0 calc(3 / var(--grid-total-columns) * 100%);
+    flex-basis: calc(3 / var(--grid-total-columns) * 100%);
+    flex-grow: 0;
+    flex-shrink: 0;
     max-width: calc(3 / var(--grid-total-columns) * 100%);
   }
   [data-musgo-block-lg="3"] {
-    flex: 0 0 calc(6 / var(--grid-total-columns) * 100%);
+    flex-basis: calc(6 / var(--grid-total-columns) * 100%);
+    flex-grow: 0;
+    flex-shrink: 0;
     max-width: calc(6 / var(--grid-total-columns) * 100%);
   }
   [data-musgo-block-lg="4"] {
-    flex: 0 0 calc(9 / var(--grid-total-columns) * 100%);
+    flex-basis: calc(9 / var(--grid-total-columns) * 100%);
+    flex-grow: 0;
+    flex-shrink: 0;
     max-width: calc(9 / var(--grid-total-columns) * 100%);
   }
   [data-musgo-block-lg="5"] {
-    flex: 0 0 calc(12 / var(--grid-total-columns) * 100%);
+    flex-basis: calc(12 / var(--grid-total-columns) * 100%);
+    flex-grow: 0;
+    flex-shrink: 0;
     max-width: calc(12 / var(--grid-total-columns) * 100%);
   }
   [data-musgo-block-lg=""] {
@@ -194,23 +233,33 @@
 }
 @media (min-width: var(--breakpoint-xl)) {
   [data-musgo-block-xl="1"] {
-    flex: 0 0 calc(1 / var(--grid-total-columns) * 100%);
+    flex-basis: calc(1 / var(--grid-total-columns) * 100%);
+    flex-grow: 0;
+    flex-shrink: 0;
     max-width: calc(1 / var(--grid-total-columns) * 100%);
   }
   [data-musgo-block-xl="2"] {
-    flex: 0 0 calc(3 / var(--grid-total-columns) * 100%);
+    flex-basis: calc(3 / var(--grid-total-columns) * 100%);
+    flex-grow: 0;
+    flex-shrink: 0;
     max-width: calc(3 / var(--grid-total-columns) * 100%);
   }
   [data-musgo-block-xl="3"] {
-    flex: 0 0 calc(6 / var(--grid-total-columns) * 100%);
+    flex-basis: calc(6 / var(--grid-total-columns) * 100%);
+    flex-grow: 0;
+    flex-shrink: 0;
     max-width: calc(6 / var(--grid-total-columns) * 100%);
   }
   [data-musgo-block-xl="4"] {
-    flex: 0 0 calc(9 / var(--grid-total-columns) * 100%);
+    flex-basis: calc(9 / var(--grid-total-columns) * 100%);
+    flex-grow: 0;
+    flex-shrink: 0;
     max-width: calc(9 / var(--grid-total-columns) * 100%);
   }
   [data-musgo-block-xl="5"] {
-    flex: 0 0 calc(12 / var(--grid-total-columns) * 100%);
+    flex-basis: calc(12 / var(--grid-total-columns) * 100%);
+    flex-grow: 0;
+    flex-shrink: 0;
     max-width: calc(12 / var(--grid-total-columns) * 100%);
   }
   [data-musgo-block-xl=""] {
